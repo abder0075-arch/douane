@@ -11,15 +11,9 @@
 <meta property="og:description" content="Droits de douane, TVA, taux de change, frais de transit : sais enfin ce que ton produit va vraiment te coûter et te rapporter.">
 <meta property="og:type" content="website">
 
-<!-- ============================================================
-     EMPLACEMENT GOOGLE ADSENSE (à activer une fois ton compte
-     AdSense approuvé — remplace ca-pub-XXXXXXXXXXXXXXXX par ton
-     véritable ID éditeur, puis décommente ce bloc) :
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5335275566420767"
  crossorigin="anonymous"></script>
-
-     ============================================================ -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -595,11 +589,22 @@
       <span class="eyebrow">Partenaires</span>
       <h2>Un espace pour les acteurs du secteur.</h2>
     </div>
-    <div class="ad-slot">
-      <span class="tag">Emplacement disponible</span><br>
-      Espace publicitaire — transitaires, assurance import, services de change.<br>
-      <a href="#" style="color:var(--rust); text-decoration:underline;">Contact pour sponsoriser cet espace</a>
-    </div>
+
+    <!--
+      Bloc pub Google AdSense.
+      Le script du <head> (client ca-pub-5335275566420767) active déjà les
+      "Auto ads" : Google peut insérer des pubs automatiquement sur la page
+      sans rien de plus. Si tu préfères un emplacement précis et contrôlé
+      ICI, crée une "Ad unit" dans ton tableau de bord AdSense, récupère
+      son "data-ad-slot" (un numéro), et remplace SLOT_ID_ICI ci-dessous.
+    -->
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-5335275566420767"
+         data-ad-slot="SLOT_ID_ICI"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </div>
 </section>
 
